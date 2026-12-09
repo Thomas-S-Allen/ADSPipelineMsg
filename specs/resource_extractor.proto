@@ -1,0 +1,36 @@
+syntax = "proto3";
+import "status.proto";
+package adsmsg;
+
+// send this to resource extractor pipeline to extract the resources (i.e. DOIS, URLs, etc.) from the paper
+message ResourceExtractorRequest {
+    string scix_id = 1;
+    string bibcode = 2;
+    string body = 3;
+    string das = 4;
+    string acknowledgments = 5;
+    repeated string aas_data_links = 6;
+    string source_version = 7;
+    Status status = 8;
+}
+
+// also support lists of the above
+message ResourceExtractorRequestList {
+	repeated ResourceExtractorRequest resource_requests = 1;
+	Status status = 2;
+}
+
+// the resource extractor pipleine eventually sends the results to master
+message ResourceExtractorResponse {
+    string scix_id = 1;
+    string bibcode = 2;
+    repeated string resources = 3;
+    string source_version = 4;
+    Status status = 5;
+}
+
+// also support lists of the above
+message ResourceExtractorResponseList {
+	repeated ResourceExtractorResponse resource_responses = 1;
+	Status status = 2;
+}
