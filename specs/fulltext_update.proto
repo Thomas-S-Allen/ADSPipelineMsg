@@ -10,4 +10,5 @@ message FulltextUpdate {
     repeated string dataset = 5;
     repeated string facility = 6;
     string das = 7;
+    repeated string aas_data_links = 8;
 }
