@@ -26,6 +26,10 @@ from .docmatch import DocMatchRecord, \
     DocMatchRecordList
 from .boostfactors import BoostRequestRecord, BoostRequestRecordList, \
     BoostResponseRecord, BoostResponseRecordList
+from .resource_extractor import ResourceExtractorRequest, \
+    ResourceExtractorRequestList, \
+    ResourceExtractorResponse, \
+    ResourceExtractorResponseList
 
 
 

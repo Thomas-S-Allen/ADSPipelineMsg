@@ -5,3 +5,4 @@ coverage==5.0.4
 pytest-cov==2.8.1
 pudb==2017.1.4
 pytest-pudb==0.7
+kombu==4.6.11
