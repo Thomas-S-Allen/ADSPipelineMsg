@@ -30,7 +30,7 @@ def get_git_version(default="v1.3.18"):
 
 setup(
     name='adsmsg',
-    version=get_git_version(default="v1.3.18"),
+    version="1.3.21",
     url='http://github.com/adsabs/ADSPipelineMsg/',
     license='MIT',
     author='NASA/SAO ADS',
